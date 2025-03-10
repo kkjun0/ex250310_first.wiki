@@ -1,9 +1,20 @@
 Welcome to the ex250310_first wiki!
+
+[네이버~](https://www.never.com)
+
 ...
 ## 1. 연습 제목 1
 - 내용 1
 - 내용 2
 
 ## 2. 연습 제목 2
-- 내용 1
-- 내용 2
+- 태그 1
+- 태그 2
+
+```c
+#include <stdio.h>
+int main()
+{
+ return 0;
+}
+```
